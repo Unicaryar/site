@@ -231,7 +231,7 @@ const cars = [
         "brand": "Mitsubishi",
         "model": "Outlander",
         "year": 2013,
-        "price": 1165700,
+        "price": 1145100,
         "mileage": 178157,
         "engine": "2.0",
         "transmission": "вариатор",
