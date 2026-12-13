@@ -341,7 +341,7 @@ const cars = [
         "brand": "Ford",
         "model": "Focus",
         "year": 2011,
-        "price": 730000,
+        "price": 699000,
         "mileage": 125561,
         "engine": "1.6",
         "transmission": "механика",
