@@ -67,7 +67,7 @@ const cars = [
         "brand": "Renault",
         "model": "Kaptur",
         "year": 2017,
-        "price": 1343000,
+        "price": 1330000,
         "mileage": 152264,
         "engine": "2.0",
         "transmission": "автомат",
