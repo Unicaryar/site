@@ -8,7 +8,7 @@ const cars = [
         "brand": "Chery",
         "model": "Tiggo 7 Pro Max",
         "year": 2022,
-        "price": 1680000,
+        "price": 1645000,
         "mileage": 44097,
         "engine": "1.5",
         "transmission": "вариатор",
