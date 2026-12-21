@@ -69,6 +69,28 @@ const cars = [
         "avitoUrl": "https://www.avito.ru/yaroslavl/avtomobili/renault_kaptur_2.0_at_2017_152_264_km_8496263178"
     },
     {
+        "id": 8498355557,
+        "title": "Kia Rio 1.4 MT, 2017, 170 173 км",
+        "brand": "Kia",
+        "model": "Rio",
+        "year": 2017,
+        "price": 1050000,
+        "mileage": 170173,
+        "engine": "1.4",
+        "transmission": "механика",
+        "drive": "",
+        "owners": "",
+        "bodyType": "",
+        "color": "",
+        "fuel": "",
+        "power": "",
+        "vin": "",
+        "description": "",
+        "images": [],
+        "video": "",
+        "avitoUrl": "https://www.avito.ru/yaroslavl/avtomobili/kia_rio_1.4_mt_2017_170_173_km_8498355557"
+    },
+    {
         "id": 8568831906,
         "title": "Kia Rio 1.4 MT, 2017, 78 489 км",
         "brand": "Kia",
