@@ -96,7 +96,7 @@ const cars = [
         "brand": "Kia",
         "model": "Rio",
         "year": 2017,
-        "price": 720000,
+        "price": 695000,
         "mileage": 78489,
         "engine": "1.4",
         "transmission": "механика",
