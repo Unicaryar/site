@@ -431,28 +431,6 @@ const cars = [
         "avitoUrl": "https://www.avito.ru/vologda/avtomobili/hyundai_solaris_1.6_mt_2011_179_235_km_8533200466"
     },
     {
-        "id": 8589074460,
-        "title": "Mitsubishi ASX 1.6 MT, 2010, 168 603 км",
-        "brand": "Mitsubishi",
-        "model": "ASX",
-        "year": 2010,
-        "price": 721000,
-        "mileage": 168603,
-        "engine": "1.6",
-        "transmission": "механика",
-        "drive": "",
-        "owners": "",
-        "bodyType": "",
-        "color": "",
-        "fuel": "",
-        "power": "",
-        "vin": "",
-        "description": "",
-        "images": [],
-        "video": "",
-        "avitoUrl": "https://www.avito.ru/vologda/avtomobili/mitsubishi_asx_1.6_mt_2010_168_603_km_8589074460"
-    },
-    {
         "id": 8497580641,
         "title": "Chevrolet Niva 1.7 MT, 2010, 52 443 км",
         "brand": "Chevrolet",
