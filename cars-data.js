@@ -387,6 +387,28 @@ const cars = [
         "avitoUrl": "https://www.avito.ru/vologda/avtomobili/hyundai_ix35_2.0_at_2011_145_103_km_8444112691"
     },
     {
+        "id": 8565270499,
+        "title": "Volkswagen Polo 1.6 MT, 2011, 168 266 км",
+        "brand": "Volkswagen",
+        "model": "Polo",
+        "year": 2011,
+        "price": 620000,
+        "mileage": 168266,
+        "engine": "1.6",
+        "transmission": "механика",
+        "drive": "",
+        "owners": "",
+        "bodyType": "",
+        "color": "",
+        "fuel": "",
+        "power": "",
+        "vin": "",
+        "description": "",
+        "images": [],
+        "video": "",
+        "avitoUrl": "https://www.avito.ru/vologda/avtomobili/volkswagen_polo_1.6_mt_2011_168_266_km_8565270499"
+    },
+    {
         "id": 8611572788,
         "title": "Ford Focus 1.6 MT, 2011, 181 249 км",
         "brand": "Ford",
