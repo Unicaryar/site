@@ -267,28 +267,6 @@ const cars = [
         "avitoUrl": "https://www.avito.ru/yaroslavl/avtomobili/volkswagen_golf_plus_1.6_mt_2012_177_124_km_8536177104"
     },
     {
-        "id": 8444112691,
-        "title": "Hyundai ix35 2.0 AT, 2011, 145 103 км",
-        "brand": "Hyundai",
-        "model": "ix35",
-        "year": 2011,
-        "price": 1040000,
-        "mileage": 145103,
-        "engine": "2.0",
-        "transmission": "автомат",
-        "drive": "",
-        "owners": "",
-        "bodyType": "",
-        "color": "",
-        "fuel": "",
-        "power": "",
-        "vin": "",
-        "description": "",
-        "images": [],
-        "video": "",
-        "avitoUrl": "https://www.avito.ru/vologda/avtomobili/hyundai_ix35_2.0_at_2011_145_103_km_8444112691"
-    },
-    {
         "id": 8565270499,
         "title": "Volkswagen Polo 1.6 MT, 2011, 168 266 км",
         "brand": "Volkswagen",
