@@ -162,7 +162,7 @@ const cars = [
         "brand": "Renault",
         "model": "Duster",
         "year": 2013,
-        "price": 815000,
+        "price": 845100,
         "mileage": 164657,
         "engine": "2.0",
         "transmission": "механика",
