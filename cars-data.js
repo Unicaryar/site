@@ -242,7 +242,7 @@ const cars = [
         "description": "",
         "images": [],
         "video": "",
-        "avitoUrl": "https://www.avito.ru/vologda/avtomobili/mitsubishi_outlander_2.0_cvt_2012_173_600_km_8377098622"
+        "avitoUrl": "https://www.avito.ru/yaroslavl/avtomobili/mitsubishi_outlander_2.0_cvt_2012_173_600_km_8377098622"
     },
     {
         "id": 8536177104,
