@@ -47,28 +47,6 @@ const cars = [
         "avitoUrl": "https://www.avito.ru/vologda/avtomobili/chery_tiggo_4_2.0_cvt_2019_181_510_km_8510488317"
     },
     {
-        "id": 8496263178,
-        "title": "Renault Kaptur 2.0 AT, 2017, 152 264 км",
-        "brand": "Renault",
-        "model": "Kaptur",
-        "year": 2017,
-        "price": 1310000,
-        "mileage": 152264,
-        "engine": "2.0",
-        "transmission": "автомат",
-        "drive": "",
-        "owners": "",
-        "bodyType": "",
-        "color": "",
-        "fuel": "",
-        "power": "",
-        "vin": "",
-        "description": "",
-        "images": [],
-        "video": "",
-        "avitoUrl": "https://www.avito.ru/yaroslavl/avtomobili/renault_kaptur_2.0_at_2017_152_264_km_8496263178"
-    },
-    {
         "id": 8568831906,
         "title": "Kia Rio 1.4 MT, 2017, 78 489 км",
         "brand": "Kia",
